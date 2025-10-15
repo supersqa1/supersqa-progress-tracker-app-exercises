@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "username": "john_doe", 
+      "password": "password123", 
+      "user_id": "user001", 
+      "email": "john@example.com", 
+      "full_name": "John Doe"
+    }, 
+    {
+      "username": "jane_smith", 
+      "password": "mypassword", 
+      "user_id": "user002", 
+      "email": "jane@example.com", 
+      "full_name": "Jane Smith"
+    }, 
+    {
+      "username": "bob_wilson", 
+      "password": "secret456", 
+      "user_id": "user003", 
+      "email": "bob@example.com", 
+      "full_name": "Bob Wilson"
+    }, 
+    {
+      "username": "test_user", 
+      "password": "testpass", 
+      "user_id": "user004", 
+      "email": "test@example.com", 
+      "full_name": "Test User"
+    }, 
+    {
+      "username": "new_user", 
+      "password": "newpass", 
+      "user_id": "user005", 
+      "email": "new@example.com", 
+      "full_name": "New User"
+    }, 
+    {
+      "username": "new_user", 
+      "password": "newpass", 
+      "user_id": "user006", 
+      "email": "new@example.com", 
+      "full_name": "New User"
+    }, 
+    {
+      "username": "new_user", 
+      "password": "newpass", 
+      "user_id": "user007", 
+      "email": "new@example.com", 
+      "full_name": "New User"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "user_data": [
+    {
+      "user_id": "user001",
+      "full_name": "John Doe",
+      "email": "john@example.com",
+      "enrolled_courses": [
+        {
+          "course_id": "python101",
+          "course_name": "Python Fundamentals",
+          "progress_percentage": 75,
+          "last_accessed": "2024-01-15",
+          "completed_lessons": 15,
+          "total_lessons": 20
+        },
+        {
+          "course_id": "webdev201",
+          "course_name": "Web Development Basics",
+          "progress_percentage": 30,
+          "last_accessed": "2024-01-10",
+          "completed_lessons": 6,
+          "total_lessons": 20
+        }
+      ],
+      "total_courses": 2,
+      "average_progress": 52.5,
+      "member_since": "2023-12-01"
+    },
+    {
+      "user_id": "user002",
+      "full_name": "Jane Smith",
+      "email": "jane@example.com",
+      "enrolled_courses": [
+        {
+          "course_id": "python101",
+          "course_name": "Python Fundamentals",
+          "progress_percentage": 100,
+          "last_accessed": "2024-01-20",
+          "completed_lessons": 20,
+          "total_lessons": 20
+        },
+        {
+          "course_id": "data202",
+          "course_name": "Data Analysis with Python",
+          "progress_percentage": 60,
+          "last_accessed": "2024-01-18",
+          "completed_lessons": 12,
+          "total_lessons": 20
+        },
+        {
+          "course_id": "ml301",
+          "course_name": "Machine Learning Basics",
+          "progress_percentage": 25,
+          "last_accessed": "2024-01-12",
+          "completed_lessons": 5,
+          "total_lessons": 20
+        }
+      ],
+      "total_courses": 3,
+      "average_progress": 61.7,
+      "member_since": "2023-11-15"
+    },
+    {
+      "user_id": "user003",
+      "full_name": "Bob Wilson",
+      "email": "bob@example.com",
+      "enrolled_courses": [
+        {
+          "course_id": "webdev201",
+          "course_name": "Web Development Basics",
+          "progress_percentage": 90,
+          "last_accessed": "2024-01-19",
+          "completed_lessons": 18,
+          "total_lessons": 20
+        }
+      ],
+      "total_courses": 1,
+      "average_progress": 90.0,
+      "member_since": "2024-01-01"
+    },
+    {
+      "user_id": "user004",
+      "full_name": "Test User",
+      "email": "test@example.com",
+      "enrolled_courses": [],
+      "total_courses": 0,
+      "average_progress": 0.0,
+      "member_since": "2024-01-21"
+    }
+  ]
+}
